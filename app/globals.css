@@ -1,6 +1,6 @@
-@import "tailwindcss/base";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root { --ink: #064089; --ocean: #0a61c9; --sky: #f1f7f9; --accent: #749dc8; --deep: #07326a; --line: #d5e4ef; }
 * { box-sizing: border-box; }
